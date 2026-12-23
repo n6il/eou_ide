@@ -117,12 +117,12 @@ args = parseArgs()
 
 EOUMODDIR='MODULES/%sL2/MODULES' % (args.cpu)
 
-os9_format='os9 format -e %s'
-os9_copy='os9 copy %s,%s %s'
-os9_copy_to='os9 copy -r %s %s,%s'
-os9_modbust='os9 modbust %s,OS9Boot'
-os9_gen='os9 gen -b%s -t%s %s'
-os9_gen_frag='os9 gen -e -b=%s -t=%s %s'
+os9_format='os9 format -e "%s"'
+os9_copy='os9 copy "%s,%s" "%s"'
+os9_copy_to='os9 copy -r "%s" "%s,%s"'
+os9_modbust='os9 modbust "%s,OS9Boot"'
+os9_gen='os9 gen -b"%s" -t"%s" "%s"'
+os9_gen_frag='os9 gen -e -b="%s" -t="%s" "%s"'
 
 kernel_ide='kernel_ide'
 bootfile_ide='OS9Boot'
